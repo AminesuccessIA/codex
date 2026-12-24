@@ -51,7 +51,7 @@ const steps = [
   [
     '02',
     'Appel découverte',
-    'Julien Ezonga vous recontacte pour comprendre votre situation : effectif, outils en place, ce qui vous gêne aujourd’hui.',
+    'Nous vous recontactons pour comprendre votre situation : effectif, outils en place, ce qui vous gêne aujourd’hui.',
   ],
   [
     '03',
