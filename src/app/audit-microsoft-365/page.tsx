@@ -180,8 +180,8 @@ export default function AuditMicrosoftPage() {
         </div>
         <p className={styles.closing}>
           L’audit est mené par Julien Ezonga, fondateur de La Pépiite IT,
-          intégrateur Microsoft en région parisienne. C’est lui qui vous
-          recontacte, pas un centre d’appels.
+          intégrateur Microsoft en région parisienne. C’est nous qui vous
+          recontactons, pas un centre d’appels.
         </p>
       </section>
 
