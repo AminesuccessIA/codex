@@ -50,7 +50,7 @@ const steps = [
   ],
   [
     '02',
-    'Échange de cadrage',
+    'Appel découverte',
     'Julien Ezonga vous recontacte pour comprendre votre situation : effectif, outils en place, ce qui vous gêne aujourd’hui.',
   ],
   [
@@ -192,7 +192,7 @@ export default function AuditMicrosoftPage() {
       >
         <p className={styles.eyebrow}>LA PROCHAINE ÉTAPE</p>
         <h2 id="booking-title">Demander votre audit gratuit</h2>
-        <p>Choisissez le créneau qui vous convient pour l’échange de cadrage.</p>
+        <p>Choisissez le créneau qui vous convient pour l’appel découverte.</p>
         {cal ? (
           <>
             <a
@@ -205,7 +205,7 @@ export default function AuditMicrosoftPage() {
             </a>
             <iframe
               className={styles.embed}
-              title="Réserver l’échange de cadrage sur Cal.com"
+              title="Réserver l’appel découverte sur Cal.com"
               src={cal}
               loading="lazy"
             />
@@ -251,7 +251,7 @@ export default function AuditMicrosoftPage() {
         <details>
           <summary>Faut-il vous donner un accès administrateur ?</summary>
           <p>
-            Pas pour commencer. L’échange de cadrage se fait sans accès. Si un
+            Pas pour commencer. L’appel découverte se fait sans accès. Si un
             examen technique plus poussé est utile, il se fait avec votre
             accord écrit, en lecture seule, et vous gardez la main à tout
             moment.
