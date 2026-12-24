@@ -1,0 +1,141 @@
+.page {
+  max-width: 1170px;
+  margin-inline: auto;
+  padding: 44px 24px 72px;
+}
+.hero {
+  display: grid;
+  gap: clamp(22px, 5vw, 70px);
+  align-items: center;
+}
+.hero h1 {
+  font-size: clamp(38px, 6vw, 72px);
+  max-width: 13ch;
+  margin-block: 14px 20px;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+.intro {
+  max-width: 47ch;
+  font-size: clamp(17px, 2.4vw, 21px);
+  color: var(--muted);
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 19px;
+  min-height: 48px;
+  border-radius: 6px;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 700;
+  margin-top: 18px;
+  text-align: center;
+}
+.cta:hover {
+  background: #e3ffa1;
+}
+.note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 10px;
+}
+.video {
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--dark);
+  color: #fff;
+}
+.video video {
+  aspect-ratio: 16 / 9;
+  display: block;
+  width: 100%;
+  background: #000;
+}
+.transcript {
+  padding: clamp(23px, 4vw, 38px);
+}
+.transcript .eyebrow {
+  color: var(--lime);
+}
+.transcript h2 {
+  font-size: clamp(25px, 3.5vw, 37px);
+  margin: 8px 0 16px;
+}
+.transcript p + p {
+  margin-top: 12px;
+}
+.section,
+.booking {
+  margin-top: clamp(45px, 7vw, 85px);
+}
+.section h2,
+.booking h2 {
+  margin-bottom: 16px;
+}
+.grid {
+  display: grid;
+  gap: 12px;
+}
+.grid article,
+.booking {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: clamp(19px, 4vw, 36px);
+  background: #fff;
+}
+.grid h3 {
+  margin: 7px 0;
+}
+.grid article p:last-child {
+  color: var(--muted);
+}
+.booking {
+  scroll-margin-top: 16px;
+}
+.booking h2 {
+  margin-top: 7px;
+}
+.calendar {
+  width: 100%;
+  height: 780px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-top: 20px;
+}
+.fallback {
+  margin-top: 16px;
+}
+.secondary {
+  display: block;
+  width: fit-content;
+  margin-top: 12px;
+  text-decoration: underline;
+}
+.section details {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.section summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.section details p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+@media (min-width: 760px) {
+  .page {
+    padding-inline: 40px;
+  }
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
